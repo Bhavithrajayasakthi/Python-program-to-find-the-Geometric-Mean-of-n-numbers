@@ -13,3 +13,9 @@ def geometric_mean():
     print("The geometric mean is:", gm)
 
 geometric_mean()
+output :
+
+Enter the number of values: 3
+Enter a real number: 2
+Enter a real number: 4
+Enter a real number: 8
