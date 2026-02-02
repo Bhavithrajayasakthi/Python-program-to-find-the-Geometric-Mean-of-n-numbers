@@ -19,3 +19,6 @@ Enter the number of values: 3
 Enter a real number: 2
 Enter a real number: 4
 Enter a real number: 8
+output:
+
+The geometric mean is: 4.0
